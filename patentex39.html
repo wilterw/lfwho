@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patente LifeWave X39™ - Innovación en Activación de Células Madre</title>
+    <meta name="description" content="Descubre la patente US10716953B1 de LifeWave X39, una innovación protegida para la activación de células madre y sus beneficios para la salud y el bienestar.">
+    <link rel="icon" href="/assets/images/lifewave-favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+</head>
+<body>
+    <div id="splash-screen">
+        <video id="intro-video" muted playsinline preload="auto">
+            <source src="/assets/video/intro.mp4" type="video/mp4">
+            Tu navegador no soporta el video.
+        </video>
+    </div>
+
+    <div class="background-video-container">
+        <video autoplay muted loop playsinline preload="auto" id="bg-video">
+            <source src="/assets/video/fondo.mp4" type="video/mp4">
+            Tu navegador no soporta videos de fondo.
+        </video>
+    </div>
+
+    <header id="main-header" class="header">
+        <div class="container">
+            <div class="header-left">
+                <div class="logo">
+                    <a href="/index.html"><img src="/assets/images/lifewave-logo.png" alt="LifeWave Logo"></a>
+                </div>
+                <a href="#" id="contact-card-link" target="_blank" class="header-contact-card">
+                    <img src="/assets/images/afiliado.jpg" alt="Contacto" class="contact-image">
+                    <div class="contact-text">
+                        <span class="name" id="affiliate-name-header"></span>
+                        <span class="title">Distribuidor Independiente</span>
+                    </div>
+                </a>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="/index.html">Inicio</a></li>
+                    <li><a href="/productos.html">Productos</a></li>
+                    <li><a href="/testimonios.html">Testimonios</a></li>
+                    <li><a href="/plan-de-compensacion.html">Plan de Negocio</a></li>
+                    <li><a href="#" id="contact-button-nav">Contacto</a></li>
+                    <li><a href="#" id="join-button-nav" target="_blank" class="cta-button join-button">Únete</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <div id="body-overlay" class="body-overlay"></div>
+    <div id="mobile-menu-panel" class="mobile-menu-panel">
+        <ul>
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="/productos.html">Productos</a></li>
+            <li><a href="/testimonios.html">Testimonios</a></li>
+            <li><a href="/plan-de-compensacion.html">Plan de Negocio</a></li>
+            <li><a href="#" id="mobile-contact-button">Contacto</a></li>
+            <li><a href="#" id="mobile-join-button" target="_blank" class="cta-button join-button">Únete</a></li>
+        </ul>
+    </div>
+
+    <div id="contact-modal" class="contact-modal-overlay" style="display: none;">
+        <div class="contact-modal-content">
+            <button id="close-contact-modal" class="contact-modal-close">&times;</button>
+            <img src="/assets/images/lifewave-logo.png" alt="LifeWave Logo" class="contact-modal-logo">
+            <h2 class="contact-modal-title">¿Cómo podemos ayudarte?</h2>
+            <p class="contact-modal-text">Elige una opción para conectar con nosotros.</p>
+            <div class="contact-modal-buttons">
+                <a href="#" id="contact-modal-direct" target="_blank" class="contact-modal-button direct">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.8 0-67.3-8.5-97.2-24.6l-7-4.1-72.5 19.1 19.4-70.5-4.5-7.3C52.5 314.3 42.1 270.5 42.1 225.9c0-99.4 80.7-180.1 180.1-180.1 49.6 0 95.3 19.5 128.8 53.1 33.5 33.5 53.1 79.2 53.1 128.8 0 99.4-80.7 180.1-182.1 180.1zM248.8 359c-4.9 0-9.8-1.1-14.3-3.2s-8.7-4.7-12.7-7.9c-4-3.2-8.2-7.3-12.5-12.1-4.2-4.8-8.4-9.8-12.3-15s-7.4-10.4-10.6-15.8c-3.2-5.4-5.7-10.9-7.4-16.5-1.7-5.6-2.5-11.2-2.5-16.8s.8-11.2 2.5-16.8c1.7-5.6 4.2-11.1 7.4-16.5s6.6-10.2 10.6-15c3.9-4.8 8.1-9.5 12.3-14.2s8.7-8.9 12.5-12.5c4-3.6 8.3-6.8 12.7-9.5s9.4-4.6 14.3-5.9c4.9-1.3 9.9-1.9 14.9-1.9 10.1 0 19.4 2.1 27.8 6.3 8.4 4.2 15.3 9.9 20.6 17.1s8.9 15.3 10.9 24.1c2 8.8 3.1 17.7 3.1 26.6 0 11.2-1.7 22.3-5.2 33.1-3.5 10.8-8.9 20.6-16.1 29.4-7.2 8.8-16.1 16.1-26.6 21.9-10.5 5.8-22.3 8.7-35.4 8.7z"/></svg>
+                    Contacto Directo
+                </a>
+                <a href="#" id="contact-modal-group" target="_blank" class="contact-modal-button group">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path fill="currentColor" d="M192 224c0-17.7-14.3-32-32-32H32c-17.7 0-32 14.3-32 32V448c0 17.7 14.3 32 32 32H160c17.7 0 32-14.3 32-32V224zM352 224c0-17.7-14.3-32-32-32H224c-17.7 0-32 14.3-32 32V448c0 17.7 14.3 32 32 32H320c17.7 0 32-14.3 32-32V224zM512 224c0-17.7-14.3-32-32-32H448c-17.7 0-32 14.3-32 32V448c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32V224zM640 96c0-17.7-14.3-32-32-32H544c-17.7 0-32 14.3-32 32V448c0 17.7 14.3 32 32 32h64c17.7 0 32-14.3 32-32V96z"/></svg>
+                    Unete al Grupo
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero patent-hero">
+            <div class="container">
+                <img src="/assets/images/lifewave-logo.png" alt="LifeWave Logo" class="hero-logo">
+                <div class="hero-content">
+                    <h1>Patente LifeWave X39™</h1>
+                    <p class="video-subtitle">
+                        La ciencia innovadora detrás de la activación de las células madre, protegida por una patente global.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="patente-info" class="comp-plan-section section-to-animate">
+            <div class="container">
+                <div class="comp-plan-card dual-column">
+                    <div class="comp-plan-content">
+                        <h2>US10716953B1: El Corazón de X39™</h2>
+                        <p>La patente US10716953B1 es el pilar que respalda la tecnología revolucionaria de LifeWave X39. Este documento técnico y legal no solo protege la invención, sino que también valida la ciencia detrás de la capacidad de X39 para elevar el péptido GHK-Cu, un factor clave en la activación de las células madre de nuestro cuerpo.</p>
+                        <p>Esta patente detalla una invención que utiliza la fototerapia para elevar los niveles de GHK-Cu, un péptido de cobre que disminuye naturalmente con la edad. Al restaurar sus niveles, X39 contribuye a una variedad de beneficios para la salud y el bienestar, desde la mejora de la cicatrización hasta el aumento de la vitalidad.</p>
+                        
+                        <h4>¿Qué implica esta patente?</h4>
+                        <ul>
+                            <li><strong>Innovación Protegida:</strong> Respalda la exclusividad de la tecnología de LifeWave X39 en la activación de células madre.</li>
+                            <li><strong>Validación Científica:</strong> Confirma la novedad y utilidad del método para elevar GHK-Cu a través de la fototerapia.</li>
+                            <li><strong>Confianza y Credibilidad:</strong> Ofrece seguridad a los usuarios y distribuidores sobre la legitimidad y los fundamentos científicos del producto.</li>
+                        </ul>
+                    </div>
+                    <div class="comp-plan-image">
+                        <img src="/assets/images/patente-x39-diagrama.jpg" alt="Diagrama de la patente X39">
+                    </div>
+                </div>
+
+                <div class="comp-plan-card">
+                    <h2>Detalles de la Patente</h2>
+                    <p>La patente US10716953B1, otorgada a David Schmidt (inventor de LifeWave), describe específicamente:</p>
+                    <table class="data-table">
+                        <tr>
+                            <td class="label">Número de Patente:</td>
+                            <td>US10716953B1</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Fecha de Publicación:</td>
+                            <td>21 de Julio de 2020</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Inventores:</td>
+                            <td>David Schmidt</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Asignado a:</td>
+                            <td>LifeWave, Inc.</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Título:</td>
+                            <td>Métodos y composiciones para la elevación de péptido GHK-Cu con el fin de mejorar la regeneración de tejidos y la salud humana</td>
+                        </tr>
+                    </table>
+                    <p style="margin-top: 20px;">Esta patente refuerza la posición de LifeWave como líder en tecnologías de salud regenerativa y fototerapia. Es una prueba tangible del compromiso de la empresa con la investigación, el desarrollo y la innovación.</p>
+                </div>
+
+                <div class="cta-buttons-container">
+                    <a href="/assets/docs/Patente x39.pdf" target="_blank" class="cta-button">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" style="width:20px; height:20px; vertical-align:middle; margin-right:8px;"><path fill="currentColor" d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32V256c0 17.7 14.3 32 32 32s32-14.3 32-32V32zM143.6 160.4c-19.4 7.5-38 17.2-55.6 28.3c-23.9 15.7-43.2 35.2-55.7 57.6c-4.9 8.9-6.3 19.3-5.2 30c1.1 10.7 4.7 21.2 10.9 30.7C81.8 376.6 148.8 448 256 448c112.6 0 205.3-83.9 220.5-195.4c4.9-19.1-1.5-39.2-16.3-54.1c-14.8-14.9-35-21.3-54.1-16.3C344.7 292.1 256 256 256 256H216c-13.3 0-24 10.7-24 24V400c0 13.3 10.7 24 24 24h40c13.3 0 24-10.7 24-24V304c0-17.7 14.3-32 32-32s32 14.3 32 32v96c0 53-43 96-96 96H216c-53 0-96-43-96-96V280c0-26.5-10.3-51.9-28.7-70.3L128 176c6.3-6.3 15-9.4 24-9.4s17.7 3.1 24 9.4l96 96c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L160 128c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l32 32z"/></svg>
+                        Descargar Patente Completa (PDF)
+                    </a>
+                    <a href="https://patents.google.com/patent/US10716953B1/en" target="_blank" class="btn-secondary">
+                        Ver Patente en Google Patents
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios" class="transition-title-section section-to-animate">
+            <div class="container">
+                <h2>La ciencia de LifeWave X39™ se refleja en la vida real</h2>
+                <p>Miles de personas experimentan los beneficios de la activación de células madre cada día.</p>
+                </div>
+        </section>
+
+        <section id="join-now" class="opportunity section-to-animate">
+            <div class="container">
+                <div class="section-title">
+                    <img src="/assets/images/lifewave-logo.png" alt="LifeWave Logo" class="section-title-logo">
+                    <h2>Descubre más sobre LifeWave X39™</h2>
+                    <p>Únete a nuestra comunidad y experimenta la revolución de la activación de células madre. ¡Tu bienestar te espera!</p>
+                </div>
+                <div class="cta-buttons-container">
+                    <a href="/productos/x39.html" class="cta-button">Ver Producto X39</a>
+                    <a href="#" id="join-button-main" target="_blank" class="btn-secondary join-button">Únete a la Comunidad</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section footer-logo-section">
+                <img src="/assets/images/lifewave-logo.png" alt="LifeWave Logo Footer">
+                <p>Tecnología patentada para una vida mejor. Descubre el poder de la luz.</p>
+                <div class="footer-contact-details">
+                    <p><strong>Contacto:</strong> <span id="affiliate-name-footer"></span></p>
+                    <p><a href="#" id="whatsapp-link-footer" target="_blank">+1 (XXX) XXX-XXXX</a></p>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="/index.html">Inicio</a></li>
+                    <li><a href="/productos.html">Productos</a></li>
+                    <li><a href="/testimonios.html">Testimonios</a></li>
+                    <li><a href="/plan-de-compensacion.html">Plan de Negocio</a></li>
+                    <li><a href="patentex39.html">Patente X39</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Recursos</h4>
+                <ul>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <li><a href="#">Políticas de Privacidad</a></li>
+                    <li><a href="#">Términos de Servicio</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 LifeWave Elite. Todos los derechos reservados. Desarrollado por LifeWave Elite.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="/js/config.js"></script>
+    <script src="/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Activar el enlace del menú para esta página si es necesario
+            const navLinks = document.querySelectorAll('.main-nav ul li a');
+            navLinks.forEach(link => {
+                if (link.href.includes('patentex39.html')) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+            // Asegurarse de que el video de introducción no se muestre si el usuario ya lo vio o si es una página interna
+            // Esta lógica puede necesitar ajustes según cómo quieras manejar el splash screen en páginas internas.
+            const splashScreen = document.getElementById('splash-screen');
+            if (splashScreen) {
+                 // Puedes usar localStorage para recordar si ya se vio la intro
+                const introSeen = sessionStorage.getItem('introSeen');
+                if (introSeen) {
+                    splashScreen.classList.add('hidden');
+                } else {
+                    // Para páginas internas, podríamos forzar que se oculte o cargue un video más corto
+                    // Por simplicidad, en páginas internas fuera del index, lo ocultamos directamente
+                    splashScreen.classList.add('hidden');
+                }
+            }
+        });
+    </script>
+</body>
+</html>

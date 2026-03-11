@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constructor de Landing Page - LifeWave</title>
+    <link rel="icon" href="assets/images/lifewave-favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/independent-styles.css">
+    <link rel="stylesheet" href="css/landing-style.css">
+</head>
+<body>
+    <div class="background-video-container">
+        <video autoplay muted loop playsinline preload="auto" id="bg-video">
+            <source src="assets/video/fondo.mp4" type="video/mp4">
+            Tu navegador no soporta videos de fondo.
+        </video>
+    </div>
+
+    <div class="landing-container">
+        <img src="assets/images/lifewave-logo.png" alt="LifeWave Logo" class="landing-logo">
+        <h1>Constructor de Landing Page</h1>
+        
+        <form id="landing-form" class="landing-form">
+            <div class="form-group">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre y apellido" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="whatsapp">Whatsapp (con código de país):</label>
+                <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ej: +17861234567" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="referido">Link de Referido (Inscripción):</label>
+                <input type="url" id="referido" name="referido" placeholder="Coloca tu link para registro directo Aqui.!" required>
+            </div>
+
+            <div class="form-group">
+                <label for="whatsapp_group">Link de Grupo de WhatsApp:</label>
+                <input type="url" id="whatsapp_group" name="whatsapp_group" placeholder="Ej: https://chat.whatsapp.com/..." required>
+            </div>
+
+            <div class="form-group">
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="Tu mejor email para notificaciones" required>
+            </div>
+            
+            <button type="submit" class="cta-button" id="submit-btn">Construir Mi Página</button>
+        </form>
+    </div>
+
+    <div id="success-modal" class="modal-overlay" style="display: none;">
+        <div class="contact-modal-content">
+            <h2>¡Solicitud Recibida!</h2>
+            <p>Tu página está en construcción y serás notificado por correo electrónico cuando esté lista y en línea.</p>
+            <button id="close-modal" class="cta-button">Entendido</button>
+        </div>
+    </div>
+
+    <script src="js/landing-script.js"></script>
+</body>
+</html>

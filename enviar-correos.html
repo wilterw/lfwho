@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Correos - LifeWave Elite</title>
+    <link rel="icon" href="assets/images/lifawave-favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/independent-styles.css">
+    <link rel="stylesheet" href="css/enviar-correos-style.css">
+</head>
+<body>
+    <div class="background-video-container">
+        <video autoplay muted loop playsinline preload="auto" id="bg-video">
+            <source src="assets/video/fondo.mp4" type="video/mp4">
+            Tu navegador no soporta videos de fondo.
+        </video>
+    </div>
+
+    <div class="header">
+        <img src="assets/images/lifewave-logo.png" alt="LifeWave Elite Logo">
+    </div>
+
+    <main class="main-content">
+        <h1>Gestión de Correos a Prospectos</h1>
+        
+        <div class="prospects-container">
+            <div class="prospects-header">
+                <div class="select-all-container">
+                    <input type="checkbox" id="select-all">
+                    <label for="select-all">Seleccionar Todos</label>
+                </div>
+                <h2>Lista de Prospectos</h2>
+            </div>
+
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Buscar por nombre o correo...">
+            </div>
+
+            <ul id="prospects-list" class="prospects-list">
+                <p>Cargando prospectos...</p>
+            </ul>
+        </div>
+        
+        <div class="actions-container">
+            <button id="btn-corte" class="action-button btn-corte">Enviar Correo de Corte</button>
+            <button id="btn-activacion" class="action-button btn-activacion">Enviar Correo de Activación</button>
+        </div>
+    </main>
+
+    <div id="notification-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <h2 id="modal-title"></h2>
+            <p id="modal-message"></p>
+            <button id="close-modal" class="cta-button">Entendido</button>
+        </div>
+    </div>
+
+    <script src="js/enviar-correos.js"></script>
+</body>
+</html>
